@@ -28,6 +28,14 @@
 
 包含[两页成果发布方案示例](skills/event-promotion-plan/references/two-slide-launch-example.md)，说明原始材料核对、两页 PPT 的结构和修改要点，供团队按具体事件复用。
 
+## 文章审查技能
+
+| 技能 | 调用名称 | 内容 |
+| --- | --- | --- |
+| [文章审查](skills/article-review/SKILL.md) | `$article-review` | 先识别文章类型，再梳理标题、章节及其关系，检查内容完整性与逻辑，并按优先级给出具体修改建议。 |
+
+适用于研究、技术与商业文章的结构审查和研究员来稿验收，涵盖产品发布、实验成果、技术创新、观点论证、行业研究和生态倡议等类型。
+
 ## 安装
 
 将 `skills/` 下需要的技能文件夹复制到个人 Codex 技能目录 `~/.codex/skills/`，保留各文件夹内的 `SKILL.md`、`agents/` 和 `references/`。
@@ -66,10 +74,21 @@
 使用 $event-promotion-plan 根据这些研究材料制作两页成果发布方案，面向全球 AI 研究员，明确内容、渠道、预期结果和关键时间线：[材料]
 ```
 
+审查文章时，输入：
+
+```text
+使用 $article-review 审查这篇文章：[正文、文件或链接]
+```
+
+默认输出类型与主题、标题与章节关系 List、完整性检查、逻辑检查和修改建议，必要时提供调整后的标题与章节结构。
+
 ## 目录
 
 ```text
 skills/
+├── article-review/
+│   ├── SKILL.md
+│   └── agents/openai.yaml
 ├── paper-full-translation/
 │   ├── SKILL.md
 │   ├── agents/openai.yaml

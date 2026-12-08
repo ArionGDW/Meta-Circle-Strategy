@@ -1,0 +1,4 @@
+interface:
+  display_name: "文章审查"
+  short_description: "识别文章类型，梳理标题与章节关系，核查内容完整性和逻辑并给出修改建议"
+  default_prompt: "请使用 $article-review 审查这篇文章：先识别类型，再列出标题、章节及其关系，检查内容完整性和逻辑，并给出按优先级排列的具体修改建议。"
