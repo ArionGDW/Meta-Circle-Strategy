@@ -1,0 +1,4 @@
+interface:
+  display_name: "战略04｜商业模式类比与迁移条件分析"
+  short_description: "拆解成熟公司的商业机制，映射至目标企业，判断适用范围及成立条件。"
+  default_prompt: "请使用 $strategy-04-model-transfer，比较云服务按量收费和 ARM 授权机制，判断目标企业哪些业务适合借鉴，哪些条件还需验证。"

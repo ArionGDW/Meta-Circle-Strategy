@@ -1,0 +1,4 @@
+interface:
+  display_name: "战略02｜对标企业全景与发展路径研究"
+  short_description: "梳理公司画像、业务、团队、客户和发展里程碑，还原关键选择及对目标企业的启发。"
+  default_prompt: "请使用 $strategy-02-company-path，梳理 一家技术企业 从研发到产品化的路径，找出改变客户交付方式的关键选择及对目标企业的启发。"

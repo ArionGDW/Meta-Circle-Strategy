@@ -1,0 +1,4 @@
+interface:
+  display_name: "战略03｜企业产品、商业模式与经营分析"
+  short_description: "分析产品矩阵、客户需求、交付方式、计价单位、收入来源和成本结构，区分事实与推测。"
+  default_prompt: "请使用 $strategy-03-product-economics，拆解一家 AI 公司的研发服务和授权业务，比较客户需求、计价、交付、收入与成本。"

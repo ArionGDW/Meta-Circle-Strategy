@@ -1,0 +1,4 @@
+interface:
+  display_name: "研究05｜实验数据复算与结论核验"
+  short_description: "核对实验基线、指标、单位和条件，复算关键数字，确定证据能够支持的表述。"
+  default_prompt: "请使用 $research-05-experiment-audit，复算所附实验表的提速倍数和损失降幅，说明哪些说法可以写进报告。"
