@@ -38,13 +38,13 @@
 
 ## 技术研究与企业战略技能
 
-| 技能 | 调用名称 | 适用问题 |
+| 技能 | 调用名称 | 内容 |
 | --- | --- | --- |
-| [研究03 技术原理通解与路线比较](skills/research-03-tech-routes/SKILL.md) | `$research-03-tech-routes` | 想弄懂技术怎么工作，或在几条路线中做选择 |
-| [研究05 实验数据复算与结论核验](skills/research-05-experiment-audit/SKILL.md) | `$research-05-experiment-audit` | 核实论文或宣传稿里的倍数、百分比和结论 |
-| [战略02 对标企业全景与发展路径研究](skills/strategy-02-company-path/SKILL.md) | `$strategy-02-company-path` | 判断一家企业在哪些节点改变了发展方向 |
-| [战略03 企业产品、商业模式与经营分析](skills/strategy-03-product-economics/SKILL.md) | `$strategy-03-product-economics` | 弄清产品卖给谁、怎样交付、收入和成本如何形成 |
-| [战略04 商业模式类比与迁移条件分析](skills/strategy-04-model-transfer/SKILL.md) | `$strategy-04-model-transfer` | 判断同行做法能否用到自己的业务 |
+| [研究03 技术原理通解与路线比较](skills/research-03-tech-routes/SKILL.md) | `$research-03-tech-routes` | 结合具体案例通俗讲解技术原理，说明输入、学习过程和输出结果，按需比较不同技术路线的成本、适用条件与局限。 |
+| [研究05 实验数据复算与结论核验](skills/research-05-experiment-audit/SKILL.md) | `$research-05-experiment-audit` | 核对实验基线、指标口径、单位和测试条件，复算关键数据，指出结论的证据边界，并给出可直接引用的表述。 |
+| [战略02 对标企业全景与发展路径研究](skills/strategy-02-company-path/SKILL.md) | `$strategy-02-company-path` | 梳理对标企业的团队、业务、客户和发展历程，还原关键决策及其影响，提炼可借鉴的做法与验证建议。 |
+| [战略03 企业产品、商业模式与经营分析](skills/strategy-03-product-economics/SKILL.md) | `$strategy-03-product-economics` | 梳理产品矩阵与客户需求，拆解交付方式、计价单位、收入来源和成本结构，区分已披露数据与估算结果。 |
+| [战略04 商业模式类比与迁移条件分析](skills/strategy-04-model-transfer/SKILL.md) | `$strategy-04-model-transfer` | 拆解成熟企业的商业模式，对照目标企业的客户需求、资源和交付能力，判断哪些做法可以迁移，并设计试点方案。 |
 
 **组合使用**　做企业对标时，先用战略02找出关键转折，再把产品和财务材料交给战略03。最后将前两步的结论、证据缺口和自身约束交给战略04，判断哪些做法值得试。只想核实实验数字时，直接用研究05。
 
