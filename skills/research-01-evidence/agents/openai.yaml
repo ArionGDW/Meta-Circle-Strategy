@@ -1,0 +1,4 @@
+interface:
+  display_name: "研究01｜专题文献检索与研究证据整理"
+  short_description: "按专题筛选文献、安排阅读顺序，整理证据表并判断样本能否支持趋势结论。"
+  default_prompt: "请使用 $research-01-evidence，围绕“自然语言能否直接生成模型”选出最值得先读的 3 篇论文。说明每篇实际生成了什么，按阅读顺序整理成证据表，附原文链接。"
