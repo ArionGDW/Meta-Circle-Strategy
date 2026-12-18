@@ -1,0 +1,4 @@
+interface:
+  display_name: "研究03｜技术原理通解与路线比较"
+  short_description: "从输入、学习过程、产物和适用条件解释技术，支持单项通俗讲解与多路线比较。"
+  default_prompt: "请使用 $research-03-tech-routes，用一个例子讲清生成模型和判断器各自学什么、输出什么，什么时候要一起用。"
