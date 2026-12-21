@@ -1,0 +1,4 @@
+interface:
+  display_name: "研究04｜原始出处与图表追溯"
+  short_description: "从转述、引文或截图追查原始出处，定位说话人、段落或图号，给出可引用的表述。"
+  default_prompt: "请使用 $research-04-source-tracing，找到这张截图对应的原图，给出原文链接、页码、图号和上下文，判断它能支持我稿子里的哪句话。"
