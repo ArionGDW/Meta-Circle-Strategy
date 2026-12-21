@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Native水平评估"
+  short_description: "自动回顾可读的 AI 对话，核算两种工时倍数并评估五项能力"
+  default_prompt: "请用 $ai-native-assessment 评估我的 AI Native 水平。"

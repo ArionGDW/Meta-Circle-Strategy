@@ -49,11 +49,31 @@
 
 **组合使用**　做技术调研时，先用研究01筛选文献并整理证据，再用研究03比较路线。做企业对标时，先用战略02找出关键转折，再把产品和财务材料交给战略03。最后将前两步的结论、证据缺口和自身约束交给战略04，判断哪些做法值得试。只想核实实验数字时，直接用研究05。
 
+## AI Native 自测
+
+| 技能 | 调用名称 | 内容 |
+| --- | --- | --- |
+| [AI Native 水平评估](skills/ai-native-assessment/SKILL.md) | `$ai-native-assessment` | 回顾本人可访问的 AI 对话，核算每工作一小时对应的 Agent 工时，结合具体任务评估五项能力并提出改进建议。 |
+
 ## 安装
 
-将 `skills/` 下需要的技能文件夹复制到个人 Codex 技能目录 `~/.codex/skills/`，保留 `SKILL.md`、`agents/` 及随附的 `references/`（如有）。
+将 `skills/` 下需要的技能文件夹复制到个人 Codex 技能目录 `~/.codex/skills/`，保留 `SKILL.md`、`agents/` 及随附的 `references/` 和 `scripts/`。
 
 ## 使用
+
+### AI Native 水平评估
+
+安装完整的 [ai-native-assessment 文件夹](skills/ai-native-assessment) 后，在新会话中输入
+
+```text
+请用 $ai-native-assessment 评估我的 AI Native 水平。
+```
+
+**使用方式**　所有岗位使用同一入口。技能先查找本人可读的 Codex、Claude Code、Gemini CLI 历史及常见 AI 对话导出文件，只在记录不足时补问实际工时等信息。计时脚本建议使用 Node.js 24，无需额外安装 npm 包。
+
+**预期输出**　按最近五个完整周的实际工时和每周 40 小时分别计算 Agent 运行倍数，分析周际波动和大型项目占比。结合历史案例评估问题描述、质量判断、并行协作、团队复用和成果转化，最后给出岗位建议。只有聊天文本的来源用于能力分析，不能据此推算运行时间。详见[计时和数据源](skills/ai-native-assessment/references/runtime.md)及[五项能力与复测](skills/ai-native-assessment/references/evidence.md)。
+
+**隐私范围**　脚本在本机只读运行。默认自测会将筛选后的历史片段带入当前 AI 对话，自动过滤可能遗漏敏感信息。如只需统计，可在请求中注明“只统计运行时间，不读取对话摘录”。
 
 ### 论文翻译与解读、推广和审查
 
@@ -165,6 +185,19 @@ $strategy-04-model-transfer 云厂商按调用次数收费，我们做定制研�
 
 ```text
 skills/
+├── ai-native-assessment/
+│   ├── SKILL.md
+│   ├── agents/openai.yaml
+│   ├── references/
+│   │   ├── evidence.md
+│   │   └── runtime.md
+│   └── scripts/
+│       ├── assess.mjs
+│       ├── claude.mjs
+│       ├── codex.mjs
+│       ├── evidence.mjs
+│       ├── other.mjs
+│       └── runtime.mjs
 ├── article-review/
 │   ├── SKILL.md
 │   └── agents/openai.yaml
